@@ -24,16 +24,14 @@
   * An authenticated and  authorized user can view and listen to their playlists
   * An authenticated and  authorized user can add and remove songs to their playlists
   * An authenticated and  authorized user can delete their playlist
-* AWS Implementation
-  * An authenticated user can listen to songs on the app
-  * An authenticated user can upload an image for their artist
-
-## Future Features
 * Favorites
   * An authenticated user can add and remove a songs from their favorites list
   * An authenticated user can view a list of favorited songs
 
 ## Bonus Features
+* AWS Implementation
+  * An authenticated user can listen to songs on the app
+  * An authenticated user can upload an image for their artist
 * Search
   * An authenticated user can search for artists and songs on the app
 * Recommendations
