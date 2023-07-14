@@ -25,8 +25,8 @@
   * An authenticated and  authorized user can add and remove songs to their playlists
   * An authenticated and  authorized user can delete their playlist
 * Favorites
-  * An authenticated user can add and remove a songs from their favorites list
-  * An authenticated user can view a list of favorited songs
+  * An authenticated user can add and remove a songs and artists from their favorites list
+  * An authenticated user can view a list of favorited songs and artists
 
 ## Bonus Features
 * AWS Implementation
